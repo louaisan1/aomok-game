@@ -1,0 +1,63 @@
+export const TRACK = {
+  WIDTH: 18,
+  BARRIER_HEIGHT: 1.5,
+  CHECKPOINT_COUNT: 20,
+  TOTAL_LAPS: 3,
+  LENGTH_SCALE: 1.0,
+} as const;
+
+export const CAR = {
+  MAX_SPEED: 120,
+  ACCELERATION: 45,
+  BRAKE_FORCE: 60,
+  FRICTION: 0.98,
+  TURN_SPEED: 2.8,
+  DRIFT_FACTOR: 0.92,
+  DRIFT_THRESHOLD: 0.4,
+  BODY_WIDTH: 2.0,
+  BODY_HEIGHT: 0.8,
+  BODY_LENGTH: 4.2,
+  WHEEL_RADIUS: 0.4,
+  WHEEL_WIDTH: 0.3,
+  SUSPENSION_REST: 0.3,
+  MASS: 1200,
+} as const;
+
+export const AI = {
+  COUNT: 5,
+  SPEED_VARIANCE: 0.15,
+  LOOK_AHEAD: 3,
+  TURN_SMOOTHING: 0.08,
+  REACTION_TIME: 0.1,
+  OVERTAKE_DISTANCE: 8,
+  BRAKING_DISTANCE: 30,
+} as const;
+
+export const CAMERA = {
+  FOLLOW_DISTANCE: 12,
+  FOLLOW_HEIGHT: 5,
+  LOOK_AHEAD: 8,
+  SMOOTHING: 0.06,
+  FOV_BASE: 70,
+  FOV_SPEED_BOOST: 15,
+} as const;
+
+export const COLORS = {
+  PLAYER: '#ff6b35',
+  AI_CARS: ['#3498db', '#e74c3c', '#2ecc71', '#9b59b6', '#f39c12'],
+  TRACK_ASPHALT: '#444455',
+  TRACK_BORDER: '#ff6b35',
+  BARRIER: '#555566',
+  SKY_TOP: '#0a0a2e',
+  SKY_BOTTOM: '#16213e',
+  GRASS: '#1a4a1a',
+} as const;
+
+export const PARTICLES = {
+  SMOKE_COUNT: 30,
+  SPARK_COUNT: 15,
+  SMOKE_LIFETIME: 0.8,
+  SPARK_LIFETIME: 0.4,
+} as const;
+
+export const MOBILE_BREAKPOINT = 768;
